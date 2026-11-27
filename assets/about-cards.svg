@@ -1,1 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="152" viewBox="0 0 900 152"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091426"/><stop offset="1" stop-color="#153b59"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/></pattern></defs><rect x="1" y="1" width="898" height="150" rx="14" fill="url(#bg)" stroke="#31536b"/><rect x="2" y="2" width="896" height="148" rx="14" fill="url(#grid)"/><g font-family="Arial, Helvetica, sans-serif"><rect x="12" y="12" width="430" height="59" rx="8" fill="#142a40" stroke="#31536b"/><text x="27" y="34" font-size="13" fill="#50d1ed" font-weight="700" text-anchor="start">EDUCATION</text><text x="27" y="55" font-size="17" fill="#ffffff" font-weight="400" text-anchor="start">Al-Qalamoun University</text><rect x="458" y="12" width="430" height="59" rx="8" fill="#142a40" stroke="#31536b"/><text x="473" y="34" font-size="13" fill="#50d1ed" font-weight="700" text-anchor="start">STUDY</text><text x="473" y="55" font-size="17" fill="#ffffff" font-weight="400" text-anchor="start">Artificial Intelligence</text><rect x="12" y="81" width="430" height="59" rx="8" fill="#142a40" stroke="#31536b"/><text x="27" y="103" font-size="13" fill="#50d1ed" font-weight="700" text-anchor="start">BACKGROUND</text><text x="27" y="124" font-size="17" fill="#ffffff" font-weight="400" text-anchor="start">Software Development</text><rect x="458" y="81" width="430" height="59" rx="8" fill="#142a40" stroke="#31536b"/><text x="473" y="103" font-size="13" fill="#50d1ed" font-weight="700" text-anchor="start">CURRENT DIRECTION</text><text x="473" y="124" font-size="17" fill="#ffffff" font-weight="400" text-anchor="start">AI Automation</text></g></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="152" viewBox="0 0 900 152">
+
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#091426"/>
+      <stop offset="1" stop-color="#153b59"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".04"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="150" rx="14" fill="url(#bg)" stroke="#31536b"/>
+
+  <rect x="2" y="2" width="896" height="148" rx="14" fill="url(#grid)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+
+    <!-- Education -->
+    <rect x="12" y="12" width="430" height="59" rx="8" fill="#142a40" stroke="#31536b"/>
+
+    <text x="27" y="34" font-size="13" fill="#50d1ed" font-weight="700" text-anchor="start">EDUCATION</text>
+
+    <text x="27" y="55" font-size="17" fill="#ffffff" font-weight="400" text-anchor="start">University of Kalamoon (UOK)</text>
+
+    <!-- Study -->
+    <rect x="458" y="12" width="430" height="59" rx="8" fill="#142a40" stroke="#31536b"/>
+
+    <text x="473" y="34" font-size="13" fill="#50d1ed" font-weight="700" text-anchor="start">STUDY</text>
+
+    <text x="473" y="55" font-size="17" fill="#ffffff" font-weight="400" text-anchor="start">Artificial Intelligence</text>
+
+    <!-- Background -->
+    <rect x="12" y="81" width="430" height="59" rx="8" fill="#142a40" stroke="#31536b"/>
+
+    <text x="27" y="103" font-size="13" fill="#50d1ed" font-weight="700" text-anchor="start">BACKGROUND</text>
+
+    <text x="27" y="124" font-size="17" fill="#ffffff" font-weight="400" text-anchor="start">Software Development</text>
+
+    <!-- Current Direction -->
+    <rect x="458" y="81" width="430" height="59" rx="8" fill="#142a40" stroke="#31536b"/>
+
+    <text x="473" y="103" font-size="13" fill="#50d1ed" font-weight="700" text-anchor="start">CURRENT DIRECTION</text>
+
+    <text x="473" y="124" font-size="17" fill="#ffffff" font-weight="400" text-anchor="start">AI Automation</text>
+
+  </g>
+
+</svg>
