@@ -7,9 +7,9 @@
 
 ## 01. About Me
 
-Informatics Engineering student at Al-Qalamoun University with a background in backend, web and mobile development. I am developing my expertise in applied AI and business automation through hands-on projects and continuous learning at Hsoub Academy and Coursera.
+Informatics Engineering student at Kalamoon of University with a background in backend, web and mobile development. I am developing my expertise in applied AI and business automation through hands-on projects and continuous learning at Hsoub Academy and Coursera.
 
-<img src="assets/about-cards.svg" alt="Education: Al-Qalamoun University. Study: Artificial Intelligence. Background: Software Development. Direction: AI Automation." width="100%">
+<img src="assets/about-cards.svg" alt="Education: Kalamoon of University. Study: Artificial Intelligence. Background: Software Development. Direction: AI Automation." width="100%">
 
 ## 02. Technical Stack
 
@@ -54,7 +54,7 @@ Flutter · Dart · React · Next.js · TypeScript · Firebase
 
 ## 05. Education & Continuous Learning
 
-- **Al-Qalamoun University** — Informatics Engineering
+- **Kalamoon of University** — Informatics Engineering
 - **Hsoub Academy** — Artificial Intelligence
 - **Coursera** — Professional and technical development
 
