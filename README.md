@@ -2,7 +2,7 @@
 <p align="center"><img src="assets/header.svg" alt="Issa Alahmad — AI and Software Development" width="100%"></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/issa-alahmad-849a58368/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/issa-alahmad-ai/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
   <a href="https://github.com/Issaalahmad1"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 
