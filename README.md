@@ -1,3 +1,4 @@
+
 <p align="center"><img src="assets/header.svg" alt="Issa Alahmad — AI and Software Development" width="100%"></p>
 
 <p align="center">
@@ -7,9 +8,9 @@
 
 ## 01. About Me
 
-Informatics Engineering student at Kalamoon of University with a background in backend, web and mobile development. I am developing my expertise in applied AI and business automation through hands-on projects and continuous learning at Hsoub Academy and Coursera.
+Informatics Engineering student at the University of Kalamoon (UOK) with a background in backend, web and mobile development. I am developing my expertise in applied AI and business automation through hands-on projects and continuous learning at Hsoub Academy and Coursera.
 
-<img src="assets/about-cards.svg" alt="Education: Kalamoon of University. Study: Artificial Intelligence. Background: Software Development. Direction: AI Automation." width="100%">
+<img src="assets/about-cards.svg" alt="Education: University of Kalamoon. Study: Artificial Intelligence. Background: Software Development. Direction: AI Automation." width="100%">
 
 ## 02. Technical Stack
 
@@ -54,7 +55,7 @@ Flutter · Dart · React · Next.js · TypeScript · Firebase
 
 ## 05. Education & Continuous Learning
 
-- **Kalamoon of University** — Informatics Engineering
+- **University of Kalamoon (UOK)** — Informatics Engineering
 - **Hsoub Academy** — Artificial Intelligence
 - **Coursera** — Professional and technical development
 
